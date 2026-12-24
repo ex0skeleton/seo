@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Web
+node_modules/
+dist/
+*.local
+
+# Local Data & Secrets
+.env
+*.db
+*.db-wal
+*.db-shm
+*.duckdb
+*.duckdb.wal
+exports/
+models/
+cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
